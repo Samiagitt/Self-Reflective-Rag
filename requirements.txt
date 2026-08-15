@@ -1,0 +1,17 @@
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+
+chromadb
+tiktoken
+
+tavily-python
+beautifulsoup4
+requests
+
+python-dotenv
+pydantic
